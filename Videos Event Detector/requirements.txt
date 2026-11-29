@@ -1,0 +1,42 @@
+# ============================================================
+# Core runtime — required for the default YOLO detector
+# ============================================================
+
+opencv-python>=4.10.0
+numpy>=1.26.0
+Pillow>=10.4.0
+
+# ============================================================
+# PyTorch for Apple Silicon (MPS)
+# ------------------------------------------------------------
+# On macOS arm64, `pip install torch torchvision` automatically
+# grabs the Metal-enabled wheel — no CUDA flags needed.
+# ============================================================
+
+torch>=2.5.0
+torchvision>=0.20.0
+
+# ============================================================
+# YOLO person detector
+# ============================================================
+
+ultralytics>=8.3.0
+huggingface_hub>=0.26.0
+omegaconf>=2.3.0            # required by the YOLO-Face-Person-Detector checkpoint
+
+# ============================================================
+# ffmpeg fallback (lets you skip `brew install ffmpeg`)
+# ============================================================
+
+imageio-ffmpeg>=0.5.1
+
+# ============================================================
+# OPTIONAL — Florence-2 detector (use with --detector florence2)
+# Uncomment the block below if you want to try it.
+# ============================================================
+
+# transformers>=4.44.0
+# accelerate>=0.34.0
+# timm>=1.0.9
+# einops>=0.8.0
+# mps-bitsandbytes

@@ -1,0 +1,75 @@
+# ============================================================
+# Video inputs & outputs (large files, don't commit)
+# ============================================================
+vids/
+filtered_people/
+filtered*/
+clips/
+videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.flv
+*.m4v
+*.webm
+*.mpg
+*.mpeg
+
+# ============================================================
+# Model weights (auto-downloaded, large)
+# ============================================================
+*.pt
+*.pth
+*.onnx
+*.bin
+*.safetensors
+models/
+yolov8x_person_face.pt
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# ============================================================
+# Tooling caches
+# ============================================================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.cache/
+
+# ============================================================
+# Hugging Face / Ultralytics local caches (if ever created locally)
+# ============================================================
+huggingface/
+ultralytics/
+runs/
+*.log
+
+# ============================================================
+# OS / editor
+# ============================================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
